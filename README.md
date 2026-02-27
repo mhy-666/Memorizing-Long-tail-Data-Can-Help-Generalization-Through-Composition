@@ -1,6 +1,8 @@
 
 # Memorizing Long-tail Data Can Help Generalization Through Composition
 
+This work has been accepted to ICLR 2026
+
 ## Model Definitions
 
 * **`resnet_mnist_models_regression.py`**
