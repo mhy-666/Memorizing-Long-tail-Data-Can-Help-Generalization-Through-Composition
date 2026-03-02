@@ -1,7 +1,8 @@
 
 # Memorizing Long-tail Data Can Help Generalization Through Composition
 
-This work has been accepted to ICLR 2026
+Official code for "Memorizing Long-tail Data Can Help Generalization Through Composition
+" (ICLR 2026)
 
 ## Model Definitions
 
